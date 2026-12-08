@@ -1,0 +1,74 @@
+% When Prefix Caching Does Nothing -- skeleton, body not written yet.
+% Build: pdflatex main && bibtex main && pdflatex main && pdflatex main
+\documentclass[10pt,twocolumn]{article}
+
+\usepackage[letterpaper,margin=0.75in]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{hyperref}
+\usepackage{xcolor}
+
+\title{\textbf{When Prefix Caching Does Nothing}\\[2pt]
+\large Measurement and Repair of Batching-Level Redundancy in LLM Serving}
+\author{Anonymous}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent
+\textbf{[SKELETON --- abstract to be written.]}
+Upstream prefix caching is widely assumed to remove cross-request redundancy, but on a
+real agent workload we measure its benefit as inert (B/A $=0.99$--$1.01$). We show that the
+remaining redundancy lives in the \emph{batch} and \emph{branch} dimensions rather than the
+prefix dimension, and quantify two mechanisms that exploit it. All numbers in this paper are
+reproducible from the evidence index shipped with the source.
+\end{abstract}
+
+\section{Introduction}
+\label{sec:intro}
+[TODO]
+
+\section{Background and Measurement Setup}
+\label{sec:setup}
+\paragraph{Hardware.} AMD Radeon Pro W7900 (gfx1100), ROCm 7.2.4.
+\paragraph{Models.} Qwen3.5-0.8B (hybrid: 24 layers, 6 with KV), Qwen2.5-1.5B and 3B
+(pure attention), Q4\_K\_M, Q8 KV cache.
+\paragraph{Workload.} [TODO: describe traces without leaking internal identifiers.]
+
+\section{Why Prefix Caching Is Inert Here}
+\label{sec:inert}
+[TODO: B/A $=0.99$--$1.01$]
+
+\section{Batch-Level Folding}
+\label{sec:fold}
+[TODO: $N=16 \rightarrow 7.44\times$; cross-model 1.79$\times$ / 2.05$\times$]
+
+\section{Branch-Level Parallelism}
+\label{sec:fork}
+[TODO: $K=32 \rightarrow 8.16\times$; scaling with context; variance $\le 1.9\%$]
+
+\section{A Contract for Safe Degradation}
+\label{sec:contract}
+[TODO: 24/24 FAILSAFE, overhead $\le 2.5\%$]
+
+\section{Negative Results}
+\label{sec:negative}
+We report findings that do not support our own mechanisms:
+[TODO: silent no-op backends, fingerprint drift at rel$=0$, contract covers corruption
+but not drift, arbitrary-boundary reuse worth only 2.9\%, lossy path $-24.5\%$ but slower]
+
+\section{Limitations}
+\label{sec:limits}
+[TODO: single model family, single accelerator, no vLLM/SGLang wall-clock comparison]
+
+\section{Conclusion}
+\label{sec:conclusion}
+[TODO]
+
+\bibliographystyle{plain}
+\bibliography{references}
+
+\end{document}

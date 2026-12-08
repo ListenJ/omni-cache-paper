@@ -1,0 +1,23 @@
+{
+  "title": "When Prefix Caching Does Nothing: Measurement and Repair of Batching-Level Redundancy in LLM Serving",
+  "description": "<p>Upstream prefix caching is widely assumed to remove cross-request redundancy in LLM serving, but on a real agent workload we measure its benefit as inert (B/A = 0.99-1.01). We show that the remaining redundancy lives in the batch and branch dimensions rather than the prefix dimension, and quantify two mechanisms that exploit it: batch-level folding (7.44x at N=16) and branch-level parallelism (8.16x at K=32, growing with context length). We also report a contract-based safe-degradation scheme (24/24 FAILSAFE, overhead &lt;= 2.5%) and a dedicated section of negative results.</p><p><strong>Status: scaffold.</strong> This deposit archives the reproducible evidence index and the LaTeX skeleton. The manuscript body is not yet complete.</p>",
+  "creators": [
+    {
+      "name": "江霖缮",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "version": "0.1.0",
+  "access_right": "open",
+  "upload_type": "software",
+  "license": "CC-BY-4.0",
+  "language": "eng",
+  "keywords": [
+    "LLM serving",
+    "prefix caching",
+    "batching",
+    "branch parallelism",
+    "measurement",
+    "negative results"
+  ]
+}
