@@ -63,10 +63,31 @@ evidence/       论文引用的实验证据索引（只放被引用的，不放�
 > 模型权重不入库。Qwen3.5-0.8B 使用 `unsloth/Qwen3.5-0.8B-GGUF`
 > （sha256 `bd258782…`）；具体 pin 见证据包。
 
+## 作者
+
+**江霖膳**（Jiang, Linshan）— Independent Researcher
+GitHub: [@ListenJ](https://github.com/ListenJ)
+
+> 学术署名使用汉语拼音 `Jiang, Linshan`（Zenodo/DOI 记录同此），
+> 中文名「江霖膳」保留于本 README 与论文致谢。
+> `ListenJ` 仅为 GitHub 账号名，不作为 DOI 署名。
+
 ## 引用
 
 若 Zenodo DOI 已生成，将显示在页面顶部徽章。
 在此之前，请引用本仓库 URL 与 commit hash。
+
+```bibtex
+@software{jiang_prefix_cache_2026,
+  author    = {Jiang, Linshan},
+  title     = {When Prefix Caching Does Nothing: Measurement and Repair of
+               Batching-Level Redundancy in LLM Serving},
+  year      = {2026},
+  publisher = {Zenodo},
+  note      = {Scaffold release; DOI pending},
+  url       = {https://github.com/ListenJ/omni-cache-paper}
+}
+```
 
 ## 许可
 
