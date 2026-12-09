@@ -1,5 +1,7 @@
 # When Prefix Caching Does Nothing
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24986227.svg)](https://doi.org/10.5281/zenodo.24986227)
+
 **Measurement and repair of batching-level redundancy in LLM serving**
 
 > 状态：**骨架（scaffold）**，尚未投稿。论文正文待填。
@@ -74,8 +76,8 @@ GitHub: [@ListenJ](https://github.com/ListenJ)
 
 ## 引用
 
-若 Zenodo DOI 已生成，将显示在页面顶部徽章。
-在此之前，请引用本仓库 URL 与 commit hash。
+**Concept DOI（引用全部版本，推荐）**：`10.5281/zenodo.24986227`
+**Version DOI（v0.1.0 快照）**：`10.5281/zenodo.24986228`
 
 ```bibtex
 @software{jiang_prefix_cache_2026,
@@ -84,10 +86,14 @@ GitHub: [@ListenJ](https://github.com/ListenJ)
                Batching-Level Redundancy in LLM Serving},
   year      = {2026},
   publisher = {Zenodo},
-  note      = {Scaffold release; DOI pending},
+  version   = {0.1.0},
+  doi       = {10.5281/zenodo.24986227},
   url       = {https://github.com/ListenJ/omni-cache-paper}
 }
 ```
+
+> 论文正文请引用 **Concept DOI**（`...24986227`），它始终解析到最新版本；
+> 引用具体快照时用 Version DOI（`...24986228`）。
 
 ## 许可
 
